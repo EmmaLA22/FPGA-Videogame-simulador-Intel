@@ -5,13 +5,13 @@ Sistema de control para un videojuego desarrollado en colaboración con **Intel*
 **Equipo 4** · Tecnológico de Monterrey, en colaboración con Intel · Feb–Mar 2024
 
 ---
-
+```
 ## 📽️ Demo
 
 > *Agrega aquí un GIF o video del juego funcionando con el control físico*
 
 ---
-
+```
 ## 🧠 ¿Cómo funciona?
 
 El sistema tiene tres capas que se comunican en cadena:
